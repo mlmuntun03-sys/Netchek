@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NetCheck — Analisis</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body data-page="analysis">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>Net<span class="accent">Check</span></span></a><button class="menu-toggle" aria-label="Buka menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button><nav class="nav"><a href="index.html">Dashboard</a><a class="active" href="analisis.html">Analisis</a><a href="speedtest.html">Speed Test</a><a href="result.html">Result</a><a href="troubleshooting.html">Troubleshooting</a></nav><span class="status-pill"><i></i> Network tools</span></header>
+<main class="container page-main"><div class="page-title"><p class="eyebrow">BANDWIDTH INSIGHT</p><h1>Analisis <span class="accent">jaringan</span></h1><p class="muted">Perkirakan kebutuhan koneksi berdasarkan aktivitas dan jumlah perangkat.</p></div>
+<section class="panel">
+ <div class="panel-head"><div><h2>Analisis kebutuhan bandwidth</h2><p class="muted small">Pilih aktivitas dan jumlah pengguna untuk mendapatkan estimasi.</p></div></div>
+ <div class="form-row"><label for="activity">Aktivitas utama</label><select id="activity"><option value="video">Streaming video HD</option><option value="4k">Streaming video 4K</option><option value="game">Online gaming</option><option value="meeting">Video conference</option><option value="browse">Browsing & media sosial</option><option value="download">Download file besar</option></select></div>
+ <div class="form-row"><label for="users">Jumlah pengguna / perangkat</label><div class="range-line"><input id="users" type="range" min="1" max="20" value="3"><output id="users-value">3 perangkat</output></div></div>
+ <button class="btn primary" id="analyze-btn">Analisis kebutuhan</button>
+ <div class="analysis-output" id="analysis-output" aria-live="polite"><div class="empty-state">Pilih aktivitas lalu tekan <b>Analisis kebutuhan</b>.</div></div>
+</section>
+<section class="panel"><div class="panel-head"><div><h2>Panduan kapasitas</h2><p class="muted small">Patokan umum, bukan jaminan kualitas layanan.</p></div></div>
+<div class="capacity-list"><div><span>Dasar</span><div class="meter"><i style="width:25%"></i></div><b>5–25 Mbps</b></div><div><span>Menengah</span><div class="meter"><i style="width:55%"></i></div><b>25–100 Mbps</b></div><div><span>Tinggi</span><div class="meter"><i style="width:82%"></i></div><b>100–300 Mbps</b></div></div></section>
+<footer>NETCHECK <span>•</span> NETWORK ASSISTANT</footer></main></body></html>

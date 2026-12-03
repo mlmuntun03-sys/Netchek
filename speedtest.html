@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NetCheck — Speed Test</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body data-page="speedtest">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">N</span><span>Net<span class="accent">Check</span></span></a><button class="menu-toggle" aria-label="Buka menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button><nav class="nav"><a href="index.html">Dashboard</a><a href="analisis.html">Analisis</a><a class="active" href="speedtest.html">Speed Test</a><a href="result.html">Result</a><a href="troubleshooting.html">Troubleshooting</a></nav><span class="status-pill"><i></i> Network tools</span></header>
+<main class="container page-main"><div class="page-title center"><p class="eyebrow">CONNECTION PERFORMANCE</p><h1>Speed <span class="accent">test</span></h1><p class="muted">Uji kecepatan koneksi internet kamu.</p></div>
+<section class="speed-panel panel">
+ <div class="test-meta"><span>SERVER <b>Cloudflare speed endpoint</b></span><span>MODE <b>Browser test</b></span></div>
+ <div class="speed-readings"><div><span>DOWNLOAD</span><strong id="download-value">—</strong><small>Mbps</small></div><div><span>UPLOAD</span><strong id="upload-value">—</strong><small>Mbps</small></div><div><span>LATENCY</span><strong id="ping-value">—</strong><small>ms</small></div></div>
+ <div class="speed-dial"><div class="dial-ring"><div class="dial-content"><span id="dial-label">READY</span><strong id="dial-number">GO</strong><small>NETCHECK</small></div></div></div>
+ <p class="test-status" id="test-status">Tekan tombol untuk memulai pengujian.</p>
+ <button class="btn primary test-button" id="start-test">Mulai pengujian <span>↗</span></button>
+ <p class="fine-print">Hasil dapat dipengaruhi perangkat, Wi-Fi, server, dan kondisi jaringan. Pengujian membutuhkan koneksi internet aktif.</p>
+</section><footer>NETCHECK <span>•</span> NETWORK ASSISTANT</footer></main></body></html>

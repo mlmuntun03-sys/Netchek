@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NetCheck — Dashboard</title><link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="home">
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Net<span class="accent">Check</span></span></a>
+  <button class="menu-toggle" aria-label="Buka menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav">
+    <a class="active" href="index.html">Dashboard</a><a href="analisis.html">Analisis</a>
+    <a href="speedtest.html">Speed Test</a><a href="result.html">Result</a><a href="troubleshooting.html">Troubleshooting</a>
+  </nav>
+  <span class="status-pill"><i></i> Network tools</span>
+</header>
+<main class="container">
+  <section class="hero">
+    <div><p class="eyebrow">NETWORK PERFORMANCE CENTER</p><h1>Internet kamu,<br><span class="accent">lebih terukur.</span></h1>
+    <p class="muted">Pantau koneksi, uji kecepatan, dan temukan solusi jaringan dalam satu tempat.</p>
+    <a class="btn primary" href="speedtest.html">Mulai Speed Test <span>↗</span></a></div>
+    <div class="hero-orb"><div class="orb-inner"><span>NET</span><strong>CHECK</strong><small>CONNECTION MONITOR</small></div></div>
+  </section>
+  <section class="section-head"><div><p class="eyebrow">OVERVIEW</p><h2>Ringkasan koneksi</h2></div><span class="muted small" id="home-updated">Siap digunakan</span></section>
+  <div class="stats-grid">
+    <article class="stat-card"><span class="stat-icon">↓</span><span class="stat-label">Download terakhir</span><strong id="home-down">— <small>Mbps</small></strong><span class="stat-foot">Hasil pengujian terakhir</span></article>
+    <article class="stat-card"><span class="stat-icon">↑</span><span class="stat-label">Upload terakhir</span><strong id="home-up">— <small>Mbps</small></strong><span class="stat-foot">Hasil pengujian terakhir</span></article>
+    <article class="stat-card"><span class="stat-icon">◉</span><span class="stat-label">Latency</span><strong id="home-ping">— <small>ms</small></strong><span class="stat-foot">Waktu respons koneksi</span></article>
+    <article class="stat-card"><span class="stat-icon">⌁</span><span class="stat-label">IP publik</span><strong class="ip-value" id="home-ip">Belum diperiksa</strong><span class="stat-foot">Alamat IP eksternal</span></article>
+  </div>
+  <section class="quick-grid">
+    <a class="quick-card" href="analisis.html"><span class="quick-symbol">▥</span><div><h3>Analisis jaringan</h3><p>Lihat estimasi kebutuhan bandwidth aplikasi.</p></div><b>→</b></a>
+    <a class="quick-card" href="troubleshooting.html"><span class="quick-symbol">⌘</span><div><h3>Troubleshooting</h3><p>Temukan langkah awal untuk masalah koneksi.</p></div><b>→</b></a>
+    <a class="quick-card" href="result.html"><span class="quick-symbol">▤</span><div><h3>Hasil pengujian</h3><p>Buka ringkasan tes terakhir yang tersimpan.</p></div><b>→</b></a>
+  </section>
+  <footer>NETCHECK <span>•</span> NETWORK ASSISTANT</footer>
+</main>
+</body></html>
